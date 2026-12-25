@@ -1,6 +1,7 @@
 # LastSeat — Concurrent Booking Engine
 
-<img width="603" height="391" alt="image" src="https://github.com/user-attachments/assets/9b843284-4b82-4747-a329-2e96a58a1b39" />
+<img width="1906" height="971" alt="image" src="https://github.com/user-attachments/assets/c01b7c79-351d-44db-95a2-87590611e6aa" />
+
 
 
 <p align="center">
@@ -32,11 +33,11 @@ LastSeat demonstrates real-time university event booking, concurrent seat reserv
 
 ### Seat selection · Light mode
 
-<img src="docs/images/seat-selection.png" alt="Interactive seat selection in light mode" width="100%">
+<img width="1903" height="975" alt="image" src="https://github.com/user-attachments/assets/9ed19b14-60f2-4c1b-9d29-cf1af327da3c" />
 
-### Demand forecasting · Light mode
+### Demand forecasting · Dark mode
 
-<img src="docs/images/demand-forecast.png" alt="Demand forecast metrics and feature importance" width="100%">
+<img width="1910" height="973" alt="image" src="https://github.com/user-attachments/assets/6df437f2-13ad-4be1-aaa1-14d8b25136f9" />
 
 ## Architecture
 
