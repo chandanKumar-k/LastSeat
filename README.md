@@ -1,8 +1,7 @@
 # LastSeat — Concurrent Booking Engine
 
-<p align="center">
-  <img src="docs/images/overview.png" alt="LastSeat dashboard overview" width="100%">
-</p>
+<img width="603" height="391" alt="image" src="https://github.com/user-attachments/assets/9b843284-4b82-4747-a329-2e96a58a1b39" />
+
 
 <p align="center">
   <strong>A real-time, multi-seat university booking platform built for software-engineering demonstrations.</strong><br>
